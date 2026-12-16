@@ -168,7 +168,7 @@ export default function ProductsPage() {
                 </div>
 
                 <Link
-                  href={`/contact?product=${encodeURIComponent(product.grade)}`}
+                  href={`/contact?product=${encodeURIComponent(product.grade)}#enquiry`}
                   className="group mt-7 inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-[#102a4a] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-orange-500"
                 >
                   Enquire About {product.grade}

@@ -1,3 +1,4 @@
+import { products } from "@/components/grades";
 import { Phone, MapPin, Mail } from "lucide-react";
 import Link from "next/link";
 import { ContactEnquiryForm } from "@/components/contact-enquiry-form";
@@ -61,7 +62,9 @@ function ArrowIcon() {
   );
 }
 
-export default function ContactPage() {
+export default async function ContactPage({ searchParams }) {
+  const requested = (await searchParams)?.product;
+  const grade = products.find(item => item.grade === requested)?.grade || "";
   return (
     <main className="pe-inner min-h-screen bg-white">
       <Header />
@@ -179,7 +182,7 @@ export default function ContactPage() {
             </div>
           </div>
 
-          <ContactEnquiryForm />
+          <ContactEnquiryForm key={grade} grade={grade} />
         </div>
       </section>
 

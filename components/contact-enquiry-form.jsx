@@ -12,8 +12,8 @@ const initialForm = {
   message: "",
 };
 
-export function ContactEnquiryForm() {
-  const [form, setForm] = useState(initialForm);
+export function ContactEnquiryForm({ grade = "" }) {
+  const [form, setForm] = useState({ ...initialForm, product: grade });
 
   function handleChange(event) {
     const { name, value } = event.target;
