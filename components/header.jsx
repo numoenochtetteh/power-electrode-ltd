@@ -57,7 +57,7 @@ function ArrowIcon() {
   );
 }
 
-export function Header() {
+export function Header({ solid = false }) {
   const pathname = usePathname();
 
   const [menuOpen, setMenuOpen] = useState(false);
@@ -67,7 +67,7 @@ export function Header() {
    * Every page uses the transparent header while positioned
    * at the top of the page.
    */
-  const transparentHeader = !scrolled && !menuOpen;
+  const transparentHeader = !solid && !scrolled && !menuOpen;
 
   useEffect(() => {
     setMenuOpen(false);
@@ -106,7 +106,7 @@ export function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
-        scrolled || menuOpen
+        solid || scrolled || menuOpen
           ? "px-3 py-2 sm:px-4 sm:py-3"
           : "px-0 py-0 sm:px-4 sm:py-3"
       } lg:px-8 lg:py-3`}

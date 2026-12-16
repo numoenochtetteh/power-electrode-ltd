@@ -172,13 +172,13 @@ function SocialIcon({ type }) {
   );
 }
 
-export function Footer() {
+export function Footer({ showQuote = true }) {
   const currentYear = new Date().getFullYear();
 
   return (
     <footer className="bg-[#102a4a] text-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        {/* Footer callout */}
+        {showQuote && (
         <div className="flex flex-col gap-5 border-b border-white/15 py-9 sm:py-11 md:flex-row md:items-center md:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-orange-400">
@@ -204,6 +204,7 @@ export function Footer() {
           </Link>
         </div>
 
+        )}
         {/* Main footer */}
         <div className="grid grid-cols-2 gap-x-6 gap-y-10 py-11 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr] lg:gap-12 lg:py-14">
           {/* Company information */}
