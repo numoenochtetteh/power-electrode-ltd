@@ -1,18 +1,12 @@
-import { Inter, Manrope } from "next/font/google";
+import { Host_Grotesk } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import { WhatsAppButton } from "@/components/whatsapp-button";
 import { BackToTopButton } from "@/components/back-to-top-button";
 import "./globals.css";
 
-const inter = Inter({
+const hostGrotesk = Host_Grotesk({
   subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin"],
-  variable: "--font-manrope",
+  variable: "--font-host-grotesk",
   display: "swap",
 });
 
@@ -84,7 +78,7 @@ export default function RootLayout({ children }) {
 
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${manrope.variable} antialiased`}>
+      <body className={`${hostGrotesk.variable} antialiased`}>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
