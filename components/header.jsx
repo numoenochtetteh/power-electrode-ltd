@@ -10,7 +10,7 @@ const navigation = [
   { name: "Products", href: "/products" },
   { name: "Manufacturing", href: "/manufacturing" },
   { name: "About", href: "/about" },
-  { name: "Careers", href: "/#careers" },
+  { name: "Jobs", href: "/jobs" },
   { name: "Contact", href: "/contact" },
 ];
 

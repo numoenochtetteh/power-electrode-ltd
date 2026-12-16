@@ -7,7 +7,7 @@ const footerLinks = [
     links: [
       { name: "About Us", href: "/about" },
       { name: "Manufacturing Process", href: "/manufacturing" },
-      { name: "Careers", href: "/#careers" },
+      { name: "Jobs", href: "/jobs" },
       { name: "Contact Us", href: "/contact" },
     ],
   },

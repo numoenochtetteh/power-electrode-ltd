@@ -1,7 +1,7 @@
 export default function sitemap() {
   const siteUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://power-electrode-ltd.vercel.app";
-  const routes = ["", "/about", "/products", "/manufacturing", "/contact"];
+    process.env.NEXT_PUBLIC_SITE_URL || "https://www.powerelectrodeltd.com";
+  const routes = ["", "/about", "/products", "/manufacturing", "/jobs", "/contact"];
 
   return routes.map((route) => ({
     url: `${siteUrl}${route}`,
