@@ -1,3 +1,4 @@
+import { linkedInPosts } from "./company-links";
 import Link from "next/link";
 
 const footerLinks = [
@@ -6,6 +7,7 @@ const footerLinks = [
     links: [
       { name: "About Us", href: "/about" },
       { name: "Manufacturing Process", href: "/manufacturing" },
+      { name: "Careers", href: "/#careers" },
       { name: "Contact Us", href: "/contact" },
     ],
   },
@@ -56,7 +58,7 @@ const socialLinks = [
   {
     name: "LinkedIn",
     type: "linkedin",
-    href: "https://www.linkedin.com/in/power-electrode-ltd-55989742b",
+    href: linkedInPosts,
   },
   {
     name: "TikTok",

@@ -10,6 +10,7 @@ const navigation = [
   { name: "Products", href: "/products" },
   { name: "Manufacturing", href: "/manufacturing" },
   { name: "About", href: "/about" },
+  { name: "Careers", href: "/#careers" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -178,7 +179,7 @@ export function Header() {
                   key={item.name}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`relative whitespace-nowrap rounded-full px-3.5 py-2 text-[12px] font-semibold transition-colors ${
+                  className={`relative whitespace-nowrap rounded-full px-2.5 xl:px-3.5 py-2 text-[12px] font-semibold transition-colors ${
                     active
                       ? "text-orange-600"
                       : "text-slate-600 hover:text-slate-950"
@@ -229,7 +230,7 @@ export function Header() {
         {/* Mobile navigation */}
         <div
           id="mobile-navigation"
-          className={`absolute left-0 right-0 top-[calc(100%+8px)] origin-top overflow-hidden rounded-[22px] border border-slate-200 bg-white p-2 shadow-[0_20px_55px_rgba(15,23,42,0.18)] transition-all duration-300 lg:hidden ${
+          className={`absolute left-0 right-0 top-[calc(100%+8px)] origin-top max-h-[calc(100dvh-112px)] overflow-y-auto rounded-[22px] border border-slate-200 bg-white p-2 shadow-[0_20px_55px_rgba(15,23,42,0.18)] transition-all duration-300 lg:hidden ${
             menuOpen
               ? "visible translate-y-0 scale-100 opacity-100"
               : "invisible -translate-y-2 scale-[0.98] opacity-0"
@@ -246,6 +247,7 @@ export function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
+                  onClick={() => setMenuOpen(false)}
                   aria-current={active ? "page" : undefined}
                   className={`group flex min-h-12 items-center justify-between rounded-2xl px-4 py-3 text-sm font-semibold ${
                     active
