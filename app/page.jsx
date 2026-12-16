@@ -1,10 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Factory, Package, MessageCircle } from "lucide-react";
 import { Header } from "@/components/header";
 import { Hero1 } from "@/components/hero1";
+import { Welder } from "@/components/welder";
+import { Benefits } from "@/components/benefits";
+import { ManufacturingDivisions } from "@/components/manufacturing-divisions";
+import { AboutPreview } from "@/components/about-preview";
 import { Footer } from "@/components/footer";
-import { products } from "@/components/grades";
-import { jobs } from "./jobs/roles";
 
 export const metadata = {
   title: "Power Electrode Ltd | Welding Electrodes in Ghana",
@@ -15,53 +16,37 @@ export const metadata = {
 
 export default function Home() {
   return (
-    <main className="pe-home">
+    <main className="min-h-screen bg-white">
       <Header />
       <Hero1 />
-      <section id="range" className="pe-wrap pe-section">
-        <div className="pe-section-head">
-          <div><p className="pe-label">Product range</p><h2>Find your electrode.</h2></div>
-          <Link className="pe-link" href="/products#compare">Compare specifications <ArrowRight size={18} /></Link>
-        </div>
-        <div className="pe-cards">
-          {products.map((product, i) => (
-            <Link key={product.grade} href={"/products#" + product.id} className="pe-grade">
-              <img loading="lazy" src={product.image} alt="" />
-              <div className="pe-grade-caption">
-                <span>{product.thickness.replace("mm", " mm")} &nbsp; / &nbsp; {product.label}</span>
-                <h3>{product.grade} <ArrowUpRight /></h3>
-                <p>{["Sheet metal, finishing and light repairs", "Everyday fabrication, frames and machinery", "Heavy fabrication and structural steel"][i]}</p>
-              </div>
-            </Link>
-          ))}
-        </div>
-      </section>
-      <section className="pe-works">
-        <div className="pe-wrap pe-section pe-columns">
-          <img loading="lazy" className="pe-plant" src="/images/process-electrode-coating.webp" alt="Electrodes moving through a coating machine" />
-          <div>
-            <p className="pe-label">Manufacturing</p>
-            <h2>Inside our factory.</h2>
-            <p className="pe-copy">At our facility in North Dawhenya, we prepare the steel core, apply the coating and inspect the finished electrodes before packing.</p>
-            <ul>
-              <li><Factory /> Local production in Greater Accra</li>
-              <li><Package /> 5 kg and 20 kg packs</li>
-              <li><MessageCircle /> Help choosing a grade for your project</li>
-            </ul>
-            <Link className="pe-link" href="/manufacturing">See how we make electrodes <ArrowRight size={18} /></Link>
+      <Welder />
+      <Benefits />
+      <ManufacturingDivisions />
+      <AboutPreview />
+      <section
+        id="careers"
+        aria-labelledby="jobs-title"
+        className="scroll-mt-24 border-y border-slate-200 bg-[#f3f7fb] px-4 py-14 sm:px-6 lg:px-8 lg:py-20"
+      >
+        <div className="mx-auto flex max-w-7xl flex-col items-start gap-7 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
+          <div className="max-w-2xl">
+            <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[0.16em] text-[#17375e]">
+              <span aria-hidden="true" className="h-0.5 w-8 bg-orange-500" />
+              Jobs
+            </p>
+            <h2 id="jobs-title" className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+              Join Power Electrode Ltd
+            </h2>
+            <p className="mt-4 text-base leading-7 text-slate-600">
+              Find out where we post openings and how to apply to join our team in Ghana.
+            </p>
           </div>
-        </div>
-      </section>
-      <section className="pe-wrap pe-section pe-columns" id="careers">
-        <div>
-          <p className="pe-label">Jobs</p>
-          <h2>Join our team.</h2>
-          <Link className="pe-link" href="/jobs">View all jobs <ArrowRight size={18} /></Link>
-        </div>
-        <div className="pe-openings">
-          {jobs.map(job => <Link key={job.slug} href={"/jobs/" + job.slug}>
-            <span><small>{job.team}</small>{job.title}</span><ArrowUpRight />
-          </Link>)}
+          <Link
+            href="/jobs"
+            className="group inline-flex min-h-12 shrink-0 items-center justify-center gap-3 rounded-full bg-[#17375e] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-slate-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-700"
+          >
+            View Jobs <span aria-hidden="true">→</span>
+          </Link>
         </div>
       </section>
       <Footer />

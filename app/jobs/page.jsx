@@ -30,8 +30,8 @@ function JobsLink() {
 
 export default function JobsPage() {
   return (
-    <main className="pe-jobs bg-[#f7f7f4] text-[#102a4a]">
-      <Header />
+    <main className="bg-[#f7f7f4] text-[#102a4a]">
+      <Header solid />
       <div className="mx-auto max-w-7xl px-5 pb-16 pt-24 sm:px-8 lg:pb-24 lg:pt-32">
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-sm">
           <Link href="/" className="text-slate-600 hover:underline">Home</Link>

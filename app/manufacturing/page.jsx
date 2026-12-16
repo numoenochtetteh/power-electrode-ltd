@@ -1,4 +1,5 @@
 import { ManufacturingProcessVideo } from "@/components/manufacturing-process-video";
+import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
 import { PageHero } from "@/components/page-hero";
@@ -67,24 +68,42 @@ const processSteps = [
   },
 ];
 
+function ArrowIcon() {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1"
+      aria-hidden="true"
+    >
+      <path
+        d="M5 12h14M13 6l6 6-6 6"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>
+  );
+}
 
 export default function ManufacturingPage() {
   return (
-    <main className="pe-inner min-h-screen bg-white">
+    <main className="min-h-screen bg-white">
       <Header />
 
       <PageHero
-        image="/images/process-core-wire.webp"
+        image="/images/frame2.webp"
         imageAlt="Power Electrode Ltd manufacturing facility"
         imagePosition="58% center"
-        eyebrow="Manufacturing"
-        title="Inside the factory"
+        eyebrow="Power Electrode Ltd Manufacturing"
+        title="Our Factory"
         description="Explore how raw materials are prepared, processed, coated, finished and packaged to produce dependable welding electrodes."
         actions={[
           { label: "Watch the Process", href: "#process-video" },
           {
             label: "Request a Quote",
-            href: "/contact#enquiry",
+            href: "/contact",
             variant: "secondary",
           },
         ]}
@@ -103,7 +122,7 @@ export default function ManufacturingPage() {
             </p>
 
             <h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-              From steel wire to finished electrode
+              From Raw Material to Finished Electrode
             </h2>
 
             <div className="mx-auto mt-5 h-1 w-16 rounded-full bg-orange-400" />
@@ -197,6 +216,43 @@ export default function ManufacturingPage() {
                 </div>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Final CTA */}
+      <section className="px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[28px] bg-[#102a4a] px-6 py-12 text-center sm:px-10">
+          <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/5" />
+          <div className="absolute -bottom-20 -left-16 h-52 w-52 rounded-full bg-white/5" />
+
+          <div className="relative mx-auto max-w-3xl">
+            <h2 className="text-3xl font-bold text-white sm:text-4xl">
+              Dependable Manufacturing. Reliable Electrodes.
+            </h2>
+
+            <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/65">
+              Contact Power Electrode Ltd to discuss product specifications,
+              availability and bulk-order requirements.
+            </p>
+
+            <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+              <Link
+                href="/contact"
+                className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-orange-500 px-7 py-4 font-semibold text-white transition-colors hover:bg-orange-600 sm:w-fit"
+              >
+                Request a Quote
+                <ArrowIcon />
+              </Link>
+
+              <Link
+                href="/products"
+                className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl border border-white/30 bg-white/10 px-7 py-4 font-semibold text-white transition-colors hover:bg-white hover:text-[#102a4a] sm:w-fit"
+              >
+                View Our Products
+                <ArrowIcon />
+              </Link>
+            </div>
           </div>
         </div>
       </section>
