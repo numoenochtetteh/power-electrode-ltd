@@ -15,7 +15,7 @@ const footerLinks = [
     title: "Products",
     links: [
       { name: "Welding Electrodes", href: "/products" },
-      { name: "Compare Grades", href: "/products#grades" },
+      { name: "Compare Grades", href: "/products#compare" },
       { name: "Bulk Orders", href: "/contact" },
       { name: "Request a Quote", href: "/contact" },
     ],
@@ -179,24 +179,23 @@ export function Footer({ showQuote = true }) {
     <footer className="bg-[#102a4a] text-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {showQuote && (
-        <div className="flex flex-col gap-5 border-b border-white/15 py-9 sm:py-11 md:flex-row md:items-center md:justify-between">
+        <div className="flex flex-col gap-5 border-b border-white/15 py-12 sm:py-16 md:flex-row md:items-center md:justify-between">
           <div className="max-w-2xl">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-orange-400">
-              Power Your Next Project
+              Product enquiries
             </p>
 
-            <h2 className="mt-3 text-2xl font-bold leading-tight sm:text-3xl">
-              Looking for dependable welding electrodes?
+            <h2 className="mt-3 text-2xl font-bold leading-tight sm:text-4xl">
+              Need a quote for your next order?
             </h2>
 
             <p className="mt-2 text-sm leading-6 text-white/65 sm:text-base">
-              Speak with our team about your welding requirements, product
-              enquiries and bulk orders.
+              Tell us the electrode grade and quantity, or ask our team for help choosing.
             </p>
           </div>
 
           <Link
-            href="/contact"
+            href="/contact#enquiry"
             className="group inline-flex min-h-12 w-full shrink-0 items-center justify-center gap-3 rounded-xl bg-orange-500 px-6 py-3 text-sm font-semibold text-white transition-colors duration-300 hover:bg-orange-600 sm:w-fit"
           >
             Request a Quote
@@ -314,7 +313,7 @@ export function Footer({ showQuote = true }) {
                           href={link.href}
                           target={isExternal ? "_blank" : undefined}
                           rel={isExternal ? "noopener noreferrer" : undefined}
-                          className="group inline-flex items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-orange-400"
+                          className="group inline-flex items-center gap-2 text-sm text-white/75 transition-colors duration-300 hover:text-orange-400"
                         >
                           <span className="h-1 w-1 rounded-full bg-white/30 transition-colors group-hover:bg-orange-400" />
                           {link.name}
@@ -322,7 +321,7 @@ export function Footer({ showQuote = true }) {
                       ) : (
                         <Link
                           href={link.href}
-                          className="group inline-flex items-center gap-2 text-sm text-white/60 transition-colors duration-300 hover:text-orange-400"
+                          className="group inline-flex items-center gap-2 text-sm text-white/75 transition-colors duration-300 hover:text-orange-400"
                         >
                           <span className="h-1 w-1 rounded-full bg-white/30 transition-colors group-hover:bg-orange-400" />
                           {link.name}

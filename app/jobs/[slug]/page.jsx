@@ -30,8 +30,8 @@ export async function generateMetadata({ params }) {
 export default async function Job({ params }) {
   const job = await getRole(params);
   return (
-    <main className="bg-[#f7f7f4] text-[#102a4a]">
-      <Header solid />
+    <main className="pe-jobs bg-[#f7f7f4] text-[#102a4a]">
+      <Header />
       <div className="mx-auto max-w-7xl px-5 pb-20 pt-24 sm:px-8 lg:pt-32">
         <Link className="inline-flex items-center gap-2 text-sm hover:underline" href="/jobs"><ArrowLeft size={16} /> All jobs</Link>
         <div className="mt-10 flex flex-wrap items-end justify-between gap-6">

@@ -162,7 +162,7 @@ function BeliefIcon({ type }) {
 
 export default function AboutPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="pe-inner min-h-screen bg-white">
       <Header />
 
       {/* About page hero */}
@@ -171,8 +171,8 @@ export default function AboutPage() {
         imageAlt="Power Electrode Ltd welding operations"
         imagePosition="58% center"
         eyebrow="Power Electrode Ltd"
-        title="About Us"
-        description="Building a dependable Ghanaian welding electrode brand focused on strength, consistency and quality manufacturing."
+        title="About us"
+        description="We manufacture welding electrodes in North Dawhenya for fabricators, contractors and workshops across Ghana."
         actions={[
           {
             label: "Contact Our Team",
@@ -200,7 +200,7 @@ export default function AboutPage() {
             </div>
 
             <h2 className="mt-5 text-3xl font-bold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-              A New Ghanaian Brand With a Powerful Purpose
+              A Ghanaian manufacturer serving local welders
             </h2>
 
             <p className="mt-6 text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
@@ -378,7 +378,7 @@ export default function AboutPage() {
               </p>
 
               <h2 className="mt-4 text-3xl font-bold leading-tight tracking-tight text-[#102a4a] sm:text-4xl lg:text-5xl">
-                Built Around a Clear Purpose
+                What guides our work
               </h2>
             </div>
 
@@ -429,49 +429,6 @@ export default function AboutPage() {
                 </p>
               </article>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Final call to action */}
-      <section className="bg-white px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[28px] bg-[#102a4a] px-6 py-12 text-center sm:px-10 lg:px-14 lg:py-16">
-          {/* Decorations */}
-          <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/5" />
-
-          <div className="absolute -bottom-20 -left-16 h-52 w-52 rounded-full bg-white/5" />
-
-          <div className="relative mx-auto max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-[0.22em] text-orange-400">
-              Work With Power Electrode Ltd
-            </p>
-
-            <h2 className="mt-4 text-3xl font-bold text-white sm:text-4xl">
-              Dependable Electrodes for Serious Welding
-            </h2>
-
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/65">
-              Speak with our team about product enquiries, availability, supply
-              requirements and bulk welding electrode orders.
-            </p>
-
-            <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
-              <Link
-                href="/contact"
-                className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-orange-500 px-7 py-4 font-semibold text-white transition-colors hover:bg-orange-600 sm:w-fit"
-              >
-                Contact Our Team
-                <ArrowIcon />
-              </Link>
-
-              <Link
-                href="/products"
-                className="group inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl border border-white/25 bg-white/10 px-7 py-4 font-semibold text-white transition-colors hover:bg-white hover:text-[#102a4a] sm:w-fit"
-              >
-                View Products
-                <ArrowIcon />
-              </Link>
-            </div>
           </div>
         </div>
       </section>

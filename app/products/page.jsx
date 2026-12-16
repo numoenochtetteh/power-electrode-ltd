@@ -1,3 +1,4 @@
+import { products } from "@/components/grades";
 import Link from "next/link";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
@@ -9,36 +10,6 @@ export const metadata = {
     "Explore welding electrodes manufactured by Power Electrode Ltd for fabrication, maintenance and industrial applications.",
   alternates: { canonical: "/products" },
 };
-
-const products = [
-  {
-    grade: "Grade 12",
-    label: "Light Duty",
-    description:
-      "Suitable for thin sheet metal, light repairs, finishing work and general maintenance applications.",
-    thickness: "2.5mm",
-    strength: "Standard",
-    applications: ["Sheet Metal", "Auto Body", "Finishing", "Light Repairs"],
-  },
-  {
-    grade: "Grade 10",
-    label: "All Purpose",
-    description:
-      "A dependable all-round electrode for everyday fabrication, machinery work and general construction.",
-    thickness: "3.2mm",
-    strength: "Medium",
-    applications: ["Fabrication", "Machinery", "Construction", "Frames"],
-  },
-  {
-    grade: "Grade 8",
-    label: "Heavy Duty",
-    description:
-      "Developed for demanding structural and industrial welding work involving heavier metal sections.",
-    thickness: "4.0mm",
-    strength: "High",
-    applications: ["Structural", "Heavy Fabrication", "Bridges", "Pipelines"],
-  },
-];
 
 const comparisonRows = [
   {
@@ -103,18 +74,18 @@ function ArrowIcon() {
 
 export default function ProductsPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="pe-inner min-h-screen bg-white">
       <Header />
 
       <PageHero
         image="/images/frame1.webp"
         imageAlt="Power Electrode Ltd welding electrodes"
         imagePosition="58% center"
-        eyebrow="Power Electrode Ltd Products"
+        eyebrow="Product catalogue"
         title="Welding Electrodes"
-        description="Quality welding electrodes manufactured for fabrication, maintenance, construction and industrial welding applications across Ghana."
+        description="Compare sizes and applications across three grades, from light repairs to heavy fabrication."
         actions={[
-          { label: "Send an Enquiry", href: "/contact" },
+          { label: "Compare grades", href: "#compare" },
           {
             label: "Call 0542470922",
             href: "tel:+233542470922",
@@ -146,22 +117,16 @@ export default function ProductsPage() {
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-3">
-            {products.map((product, index) => (
+            {products.map((product) => (
               <article
-                key={product.grade}
+                key={product.grade} id={product.id}
                 className="group flex flex-col overflow-hidden rounded-[24px] border border-slate-200 bg-white p-6 shadow-[0_12px_35px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:border-orange-200 hover:shadow-xl sm:p-7"
               >
-                <div className="flex items-start justify-between gap-4">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-orange-50 text-sm font-bold text-orange-500 transition-colors group-hover:bg-orange-500 group-hover:text-white">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-
-                  <span className="rounded-full bg-orange-50 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.15em] text-orange-500">
-                    {product.label}
-                  </span>
+                <div className="-mx-6 -mt-6 mb-6 overflow-hidden sm:-mx-7 sm:-mt-7">
+                  <img loading="lazy" className="h-52 w-full object-cover transition-transform duration-500 group-hover:scale-105" src={product.image} alt="" />
                 </div>
-
-                <h3 className="mt-6 text-2xl font-bold text-slate-900">
+                <span className="text-xs font-bold uppercase tracking-widest text-orange-800">{product.label}</span>
+                <h3 className="mt-2 text-2xl font-bold text-slate-900">
                   {product.grade}
                 </h3>
 
@@ -216,7 +181,7 @@ export default function ProductsPage() {
       </section>
 
       {/* Product comparison */}
-      <section className="bg-white px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
+      <section id="compare" className="bg-white px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
         <div className="mx-auto max-w-6xl">
           <div className="text-center">
             <p className="text-xs font-bold uppercase tracking-[0.22em] text-orange-500">
@@ -321,34 +286,6 @@ export default function ProductsPage() {
           <div className="mt-5 rounded-xl border border-orange-200 bg-orange-50 p-4 text-center text-sm leading-6 text-slate-600">
             Contact our team to confirm product availability and the correct
             electrode specification for your application.
-          </div>
-        </div>
-      </section>
-
-      {/* Final CTA */}
-      <section className="bg-white px-4 py-20 sm:px-6 lg:px-8 lg:py-24">
-        <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[28px] bg-[#102a4a] px-6 py-12 text-center sm:px-10">
-          <div className="absolute -right-16 -top-20 h-56 w-56 rounded-full bg-white/5" />
-
-          <div className="absolute -bottom-20 -left-16 h-52 w-52 rounded-full bg-white/5" />
-
-          <div className="relative mx-auto max-w-3xl">
-            <h2 className="text-3xl font-bold text-white sm:text-4xl">
-              Need Help Choosing an Electrode?
-            </h2>
-
-            <p className="mx-auto mt-4 max-w-2xl leading-7 text-white/65">
-              Tell the Power Electrode Ltd team about your welding application,
-              material and order requirements.
-            </p>
-
-            <Link
-              href="/contact"
-              className="group mt-7 inline-flex min-h-14 w-full items-center justify-center gap-3 rounded-xl bg-orange-500 px-7 py-4 font-semibold text-white transition-colors hover:bg-orange-600 sm:w-fit"
-            >
-              Speak With Our Team
-              <ArrowIcon />
-            </Link>
           </div>
         </div>
       </section>

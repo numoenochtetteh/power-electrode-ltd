@@ -1,3 +1,4 @@
+import { Phone, MapPin, Mail } from "lucide-react";
 import Link from "next/link";
 import { ContactEnquiryForm } from "@/components/contact-enquiry-form";
 import { Footer } from "@/components/footer";
@@ -14,7 +15,7 @@ export const metadata = {
 
 const contactDetails = [
   {
-    number: "01",
+    icon: Phone,
     title: "Call Our Team",
     detail: "0542470922",
     description: "Speak with us about products, prices and availability.",
@@ -22,7 +23,7 @@ const contactDetails = [
     action: "Call now",
   },
   {
-    number: "02",
+    icon: MapPin,
     title: "Visit Our Location",
     detail: "North Dawhenya",
     description:
@@ -31,7 +32,7 @@ const contactDetails = [
     action: "Get directions",
   },
   {
-    number: "03",
+    icon: Mail,
     title: "Email Our Team",
     detail: "info@powerelectrode.com",
     description:
@@ -62,16 +63,16 @@ function ArrowIcon() {
 
 export default function ContactPage() {
   return (
-    <main className="min-h-screen bg-white">
+    <main className="pe-inner min-h-screen bg-white">
       <Header />
 
       <PageHero
         image="/images/frame4.webp"
         imageAlt="Contact Power Electrode Ltd"
         imagePosition="58% center"
-        eyebrow="Get in Touch"
-        title="Contact Us"
-        description="Contact Power Electrode Ltd for product information, quotations, bulk orders and electrode recommendations."
+        eyebrow="Contact us"
+        title="Talk to our team"
+        description="Tell us what you’re welding and how much you need. We can help with grades, pricing and bulk orders."
         actions={[
           { label: "Send an Enquiry", href: "#enquiry" },
           {
@@ -92,7 +93,7 @@ export default function ContactPage() {
               className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-[0_12px_35px_rgba(15,23,42,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-orange-200 hover:shadow-lg"
             >
               <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-orange-50 text-sm font-bold text-orange-500 transition-colors group-hover:bg-orange-500 group-hover:text-white">
-                {item.number}
+                <item.icon size={22} aria-hidden="true" />
               </span>
 
               <h2 className="mt-5 text-lg font-bold text-slate-900">
@@ -282,7 +283,7 @@ export default function ContactPage() {
         </div>
       </section>
 
-      <Footer />
+      <Footer showQuote={false} />
     </main>
   );
 }
