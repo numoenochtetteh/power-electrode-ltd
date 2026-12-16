@@ -75,8 +75,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-host-grotesk);
-  --font-heading: var(--font-host-grotesk);
+  --font-sans: var(--font-inter);
+  --font-heading: var(--font-manrope);
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -128,7 +128,7 @@
     @apply bg-white text-foreground;
     min-width: 320px;
     overflow-x: hidden;
-    font-family: var(--font-host-grotesk), Arial, sans-serif;
+    font-family: var(--font-inter), Arial, sans-serif;
   }
 
   h1,
@@ -137,13 +137,13 @@
   h4,
   h5,
   h6 {
-    font-family: var(--font-host-grotesk), Arial, sans-serif;
+    font-family: var(--font-manrope), Arial, sans-serif;
     letter-spacing: -0.035em;
   }
 
   button,
   a {
-    font-family: var(--font-host-grotesk), Arial, sans-serif;
+    font-family: var(--font-inter), Arial, sans-serif;
     -webkit-tap-highlight-color: transparent;
   }
 
