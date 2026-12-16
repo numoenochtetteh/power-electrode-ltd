@@ -3,7 +3,7 @@ import { ArrowUpRight, ChevronRight, Linkedin, MapPin, Plus } from "lucide-react
 import { linkedInPosts } from "@/components/company-links";
 import { Footer } from "@/components/footer";
 import { Header } from "@/components/header";
-import WorkAreas from "./work-areas";
+import JobListings from "./work-areas";
 
 export const metadata = {
   title: "Jobs",
@@ -12,7 +12,6 @@ export const metadata = {
 };
 
 const guide = [
-  ["Where can I find current openings?", "Open our LinkedIn posts and look for a vacancy announcement. Check the closing date before you apply. The work areas above describe what we do and may not have an opening today."],
   ["What should I prepare?", "Read the requirements in the announcement. If it asks for a CV, highlight experience relevant to the role and include the certificates or other documents requested."],
   ["How do I submit my application?", "Use the link or contact details in the vacancy announcement. Include the job title and any reference number requested, then submit before the deadline."],
   ["How can I hear about future jobs?", "Follow Power Electrode Ltd on LinkedIn and turn on page notifications to hear about new posts."],
@@ -22,7 +21,7 @@ function JobsLink() {
   return (
     <a href={linkedInPosts} target="_blank" rel="noopener noreferrer"
       className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#102a4a] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#214976]">
-      <Linkedin size={17} aria-hidden="true" /> View jobs on LinkedIn
+      <Linkedin size={17} aria-hidden="true" /> Company posts on LinkedIn
       <ArrowUpRight size={17} aria-hidden="true" />
       <span className="sr-only">(opens in a new tab)</span>
     </a>
@@ -50,12 +49,12 @@ export default function JobsPage() {
           </div>
           <div>
             <p className="mb-6 max-w-lg text-base leading-relaxed text-slate-600 sm:text-lg">
-              From making welding electrodes to getting them to customers across Ghana, explore where your skills fit. We publish vacancies on LinkedIn.
+              We’re hiring a Chemical Engineer and a Sales Representative. Choose a role below to see what you’ll do and how to apply.
             </p>
-            <JobsLink />
+            <a href="#openings" className="inline-flex min-h-12 items-center rounded-full bg-[#102a4a] px-6 text-sm font-semibold text-white hover:bg-[#214976]">View open jobs ↓</a>
           </div>
         </div>
-        <WorkAreas />
+        <div id="openings" className="scroll-mt-28"><JobListings /></div>
       </div>
       <section id="apply" className="scroll-mt-20 bg-white">
         <div className="mx-auto grid max-w-7xl items-start gap-9 px-5 py-16 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16 lg:py-24">
