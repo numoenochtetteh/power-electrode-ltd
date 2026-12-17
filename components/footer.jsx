@@ -48,7 +48,7 @@ const socialLinks = [
   {
     name: "Facebook",
     type: "facebook",
-    href: "https://www.facebook.com/people/Power-Electrode-Ltd/61593163207576/",
+    href: "https://web.facebook.com/profile.php?id=61594163047785",
   },
   {
     name: "Instagram",
