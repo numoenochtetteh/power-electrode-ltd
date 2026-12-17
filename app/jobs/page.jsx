@@ -21,7 +21,7 @@ function JobsLink() {
   return (
     <a href={linkedInPosts} target="_blank" rel="noopener noreferrer"
       className="inline-flex min-h-12 items-center justify-center gap-3 rounded-full bg-[#102a4a] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#214976]">
-      <Linkedin size={17} aria-hidden="true" /> Company posts on LinkedIn
+      <Linkedin size={17} aria-hidden="true" /> Open LinkedIn posts
       <ArrowUpRight size={17} aria-hidden="true" />
       <span className="sr-only">(opens in a new tab)</span>
     </a>
@@ -49,7 +49,7 @@ export default function JobsPage() {
           </div>
           <div>
             <p className="mb-6 max-w-lg text-base leading-relaxed text-slate-600 sm:text-lg">
-              We’re hiring a Chemical Engineer and a Sales Representative. Choose a role below to see what you’ll do and how to apply.
+              We’re hiring a Chemical Engineer, a Sales Representative and a Marketing Manager. Choose a role below to see what you’ll do and how to apply.
             </p>
             <a href="#openings" className="inline-flex min-h-12 items-center rounded-full bg-[#102a4a] px-6 text-sm font-semibold text-white hover:bg-[#214976]">View open jobs ↓</a>
           </div>

@@ -41,7 +41,7 @@ export default async function Job({ params }) {
             <p className="mt-3 text-lg text-slate-600">Power Electrode Ltd</p>
           </div>
           <div className="flex flex-wrap gap-3">
-            <a href="#apply" className="inline-flex min-h-12 items-center gap-3 rounded-full bg-[#102a4a] px-6 text-sm font-semibold text-white hover:bg-[#214976]">Apply now <ArrowRight size={17} /></a>
+            <a href={linkedInPosts} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center gap-3 rounded-full bg-[#102a4a] px-6 text-sm font-semibold text-white hover:bg-[#214976]">Open LinkedIn posts <ArrowUpRight size={17} aria-hidden="true" /><span className="sr-only">(opens in a new tab)</span></a>
             <Share />
           </div>
         </div>

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowDown, ArrowRight, Factory, Handshake, Search, X } from "lucide-react";
+import { ArrowDown, ArrowRight, Factory, Handshake, Megaphone, Search, X } from "lucide-react";
 import { jobs as areas } from "./roles";
 
 export default function JobListings() {
@@ -55,7 +55,7 @@ export default function JobListings() {
           )}
           <div className="space-y-4">
             {matches.map(({ title, team, skills, summary, slug }) => {
-              const Icon = team === "Sales" ? Handshake : Factory;
+              const Icon = team === "Marketing" ? Megaphone : team === "Sales" ? Handshake : Factory;
               return (
                 <Link key={slug} href={`/jobs/${slug}`}
                   className="group flex items-start gap-5 rounded-2xl border border-black/10 bg-white p-5 transition hover:border-orange-400 hover:shadow-md sm:p-7">

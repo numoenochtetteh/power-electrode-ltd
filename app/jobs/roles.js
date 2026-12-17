@@ -24,5 +24,18 @@ export const jobs = [
       "Coordinate orders with the dispatch team and stay in touch with customers about repeat purchases."
     ],
     experience: "Share an example of turning an enquiry into an order or bringing a customer back. Highlight how you explained the product, handled questions and followed up."
+  },
+  {
+    slug: "marketing-manager",
+    title: "Marketing Manager",
+    team: "Marketing",
+    skills: ["Campaign planning", "Market research", "Digital marketing"],
+    summary: "Lead campaigns that introduce Power Electrode products to welders, distributors and contractors across Ghana.",
+    duties: [
+      "Plan product campaigns with the sales team and choose channels that reach workshops and distributors.",
+      "Develop product guides, social media content and promotional materials for dealers.",
+      "Track enquiries and sales from each campaign and use customer feedback to improve the next one."
+    ],
+    experience: "Describe a campaign you led. Tell us who you wanted to reach, how you chose your channels and what changed in enquiries or sales."
   }
 ];
